@@ -1,0 +1,176 @@
+
+/* ========================================
+   FOODVISION AI 2.0
+   MODERN AI DASHBOARD
+======================================== */
+
+:root {
+    --primary: #72E6A1;
+    --background: #0E1117;
+    --sidebar: #171B24;
+    --card: #1B2130;
+    --border: #30394D;
+    --text: #E8EAF0;
+    --muted: #A0A8B8;
+}
+
+/* MAIN BACKGROUND */
+
+.stApp {
+    background: var(--background);
+    color: var(--text);
+}
+
+.block-container {
+    max-width: 1440px;
+    padding-top: 2.5rem;
+    padding-bottom: 2rem;
+}
+
+/* SIDEBAR */
+
+[data-testid="stSidebar"] {
+    background: var(--sidebar);
+    border-right: 1px solid var(--border);
+}
+
+/* HEADER */
+
+.main-title {
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: -2px;
+    color: var(--primary);
+    margin-bottom: 5px;
+}
+
+.sub-title {
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+/* METRIC CARDS */
+
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        145deg, #1B2130, #171B24
+    );
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 22px;
+    transition: all 0.25s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary);
+    box-shadow: 0 8px 25px #72E6A110;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--primary);
+    font-weight: 800;
+    font-size: 32px;
+}
+
+/* FILE UPLOADER */
+
+[data-testid="stFileUploaderDropzone"] {
+    background: #171B24;
+    border: 2px dashed #394759;
+    border-radius: 18px;
+    padding: 30px;
+    transition: all 0.25s ease;
+}
+
+[data-testid="stFileUploaderDropzone"]:hover {
+    border-color: var(--primary);
+    background: #1C2927;
+}
+
+/* BUTTONS */
+
+.stButton button,
+.stDownloadButton button {
+    border-radius: 12px;
+    min-height: 46px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.stButton button:hover,
+.stDownloadButton button:hover {
+    border-color: var(--primary);
+    box-shadow: 0 0 18px #72E6A120;
+}
+
+/* IMAGES */
+
+[data-testid="stImage"] img {
+    border-radius: 16px;
+    border: 1px solid var(--border);
+}
+
+/* DATA TABLE */
+
+[data-testid="stDataFrame"] {
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+}
+
+/* TABS */
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 10px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background: var(--card);
+    border-radius: 10px;
+    padding: 12px 20px;
+}
+
+.stTabs [aria-selected="true"] {
+    color: var(--primary);
+}
+
+/* DIVIDER */
+
+hr {
+    border-color: var(--border);
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #394759;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 32px;
+    }
+
+    .block-container {
+        padding-top: 1.5rem;
+    }
+}
